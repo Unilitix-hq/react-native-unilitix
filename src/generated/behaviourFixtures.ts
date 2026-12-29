@@ -8,7 +8,7 @@ import { join } from 'path';
 export type JsonValue = null | boolean | number | string | JsonValue[] | { [k: string]: JsonValue };
 export type BehaviourPlatform = 'android' | 'ios' | 'flutter' | 'react-native';
 
-export const behaviourContractVersion = '1.4.0';
+export const behaviourContractVersion = '1.5.0';
 export const behaviourSteps = ["init", "track", "screen", "identify", "reset", "setConsent", "advanceTime", "setNetwork", "background", "foreground", "flush", "recordError", "crashNextLaunch", "restart", "serverResponds", "repeat", "expectRequests", "expectEvents", "expectState"] as const;
 export type BehaviourAction = (typeof behaviourSteps)[number];
 export const behaviourStateKeys = ["anonymousId", "consent", "queueLength", "replaySampled", "screen", "sessionId", "uploadsPaused", "userId"] as const;

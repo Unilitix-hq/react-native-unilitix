@@ -107,7 +107,13 @@ export interface UnilitixConfig {
    * text). Default: true. Opt a view out with the native unmask API.
    */
   maskAllText?: boolean;
-  /** Black out image views in replay. Default: false */
+  /**
+   * Black out image views in replay. Default: true (since 2.1.0; false
+   * before), so photos of documents, cards and faces are not captured unless
+   * the app decides they may be. Keep one image visible with
+   * `<UnilitixUnmask>`; turn this off only when the app's images hold
+   * nothing personal.
+   */
   maskImages?: boolean;
   /** Capture DOM snapshots for session replay. Default: true */
   captureSnapshots?: boolean;
@@ -465,7 +471,7 @@ function buildInitOptions(apiKey: string, config?: UnilitixConfig) {
     maskInputsInScreenshots:
       config?.maskInputsInScreenshots ?? config?.maskInputs ?? true,
     maskAllText: config?.maskAllText ?? true,
-    maskImages: config?.maskImages ?? false,
+    maskImages: config?.maskImages ?? true,
     captureSnapshots: config?.captureSnapshots ?? true,
     captureScreenshots: config?.captureScreenshots ?? true,
     uploadScreenshotsOnWifiOnly: config?.uploadScreenshotsOnWifiOnly ?? true,

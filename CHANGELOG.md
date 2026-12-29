@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.0] - Unreleased
+
+SDK contract 1.5.0.
+
+### Changed
+- **`maskImages` now defaults to `true`.** Session replay blacks out image
+  views unless the app says otherwise. Before, images were captured unless
+  the app opted in, so a photo of an ID document, a bank card or a face shown
+  in the app ended up in replay.
+  - To keep an image visible, wrap it in `<UnilitixUnmask>`.
+  - To go back to the old behaviour for the whole app, pass
+    `maskImages: false` to `Unilitix.init`. Do that only if no screen shows
+    personal images.
+  - Nothing else changes; text and input masking are as before.
+
 ## [2.0.0] - Unreleased
 
 Release order:

@@ -83,6 +83,7 @@ describe('Unilitix SDK', () => {
           apiKey: 'test_api_key',
           maskInputs: true,
           maskAllText: true,
+          maskImages: true,
           sampleRate: 1.0,
         })
       );

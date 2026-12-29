@@ -333,7 +333,7 @@ await Unilitix.init('YOUR_API_KEY', {
   consent: 'granted',           // 'denied' collects nothing; see below
   maskInputs: true,
   maskAllText: true,            // iOS; applied on Android once the library exposes it
-  maskImages: false,
+  maskImages: true,             // black out images (default since 2.1.0)
   captureSnapshots: true,       // session replay DOM snapshots
   captureScreenshots: true,     // session replay screenshots
   uploadScreenshotsOnWifiOnly: true,

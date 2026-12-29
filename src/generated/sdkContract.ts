@@ -3,7 +3,7 @@
 
 /** The Unilitix SDK contract (see sdk-contract.md in the api repo). */
 export const SdkContract = {
-  version: "1.4.0",
+  version: "1.5.0",
   eventTypes: ["SESSION_START", "TAP", "RAGE_TAP", "SCROLL", "NAVIGATE", "CUSTOM", "EXCEPTION", "CRASH", "ANR"],
   eventTypeAliases: { "NAV": "NAVIGATE" },
   networkTypes: ["WIFI", "ETHERNET", "5G", "4G", "3G", "2G", "CELLULAR", "OFFLINE", "UNKNOWN"],
@@ -54,7 +54,7 @@ export const SdkContract = {
     sessionTimeoutSeconds: 1800,
     maskInputs: true,
     maskAllText: true,
-    maskImages: false,
+    maskImages: true,
     maskInputsInScreenshots: true,
     replaySampleRate: 1.0,
     captureSnapshots: true,
